@@ -1,0 +1,15 @@
+{
+    "tests_by_mangled_function_name": {
+        "app.x_verificar_maioridade": [
+            "tests/test_app.py::test_limite",
+            "tests/test_app.py::test_menor",
+            "tests/test_app.py::test_adulto"
+        ]
+    },
+    "duration_by_test": {
+        "tests/test_app.py::test_adulto": 0.00043522300256881863,
+        "tests/test_app.py::test_menor": 0.000350764996255748,
+        "tests/test_app.py::test_limite": 0.0005632510001305491
+    },
+    "stats_time": 0.215591741
+}

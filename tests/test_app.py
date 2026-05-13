@@ -6,6 +6,6 @@ def test_adulto():
 def test_menor():
     assert verificar_maioridade(10) is False
     
-# PARA MATAR O MUTANTE, você precisaria deste teste (adicione no vídeo):
-# def test_limite():
-#     assert verificar_maioridade(18) is True
+# PARA MATAR O MUTANTE, você precisaria deste teste
+def test_limite():
+    assert verificar_maioridade(18) is True

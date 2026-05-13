@@ -1,0 +1,15 @@
+{
+    "exit_code_by_key": {
+        "app.x_verificar_maioridade__mutmut_1": 1,
+        "app.x_verificar_maioridade__mutmut_2": 1
+    },
+    "durations_by_key": {
+        "app.x_verificar_maioridade__mutmut_2": 0.062566,
+        "app.x_verificar_maioridade__mutmut_1": 0.064116
+    },
+    "type_check_error_by_key": {},
+    "estimated_durations_by_key": {
+        "app.x_verificar_maioridade__mutmut_1": 0.0013492389989551157,
+        "app.x_verificar_maioridade__mutmut_2": 0.0013492389989551157
+    }
+}
